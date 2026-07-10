@@ -58,7 +58,7 @@ include "provider" {
 }
 
 terraform {
-  source = "git::ssh://git@github.com/weyderfs/tofu-databricks-modules.git//volume?ref=<commit-sha>"
+  source = "git::ssh://git@github.com/opentofu-databricks-modules.git//volume?ref=<commit-sha>"
 }
 
 inputs = {
